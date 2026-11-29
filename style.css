@@ -297,7 +297,41 @@ body {
     border: 1px solid var(--border);
     text-align: center;
 }
+.contact__buttons {
+    display: flex;
+    justify-content: center;
+}
 
+.btn--vk {
+    background-color: #0077FF;
+    color: #ffffff;
+    font-size: 1.05rem;
+    padding: 14px 32px;
+    width: 100%;
+    max-width: 340px;
+}
+
+.btn--vk:hover {
+    background-color: #0062d6;
+}
+
+.contact__note {
+    margin-top: 16px;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.contact__privacy {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+}
 .btn--tg {
     background-color: #24A1DE;
     color: #ffffff;
